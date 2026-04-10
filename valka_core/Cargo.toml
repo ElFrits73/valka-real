@@ -1,0 +1,40 @@
+[workspace]
+resolver = "2"
+members  = [
+    "crates/valka-alloc",
+    "crates/valka-io",
+    "crates/valka-compress",
+    "crates/valka-pdf",
+    "crates/valka-docx",
+    "crates/valka-image",
+    "crates/valka-document",
+    "crates/valka-search",
+    "crates/valka-cli",
+]
+
+[workspace.package]
+version   = "0.1.0"
+edition   = "2021"
+authors   = ["Holskyn Lab <engineering@holskyn.com>"]
+license   = "UNLICENSED"
+
+[workspace.dependencies]
+valka-alloc    = { path = "crates/valka-alloc" }
+valka-io       = { path = "crates/valka-io" }
+valka-compress = { path = "crates/valka-compress" }
+valka-pdf      = { path = "crates/valka-pdf" }
+valka-docx     = { path = "crates/valka-docx" }
+valka-image    = { path = "crates/valka-image" }
+valka-document = { path = "crates/valka-document" }
+valka-search   = { path = "crates/valka-search" }
+
+[profile.release]
+opt-level     = 3
+lto           = "fat"
+codegen-units = 1
+panic         = "abort"
+strip         = "symbols"
+
+[profile.dev]
+opt-level = 1
+debug     = true

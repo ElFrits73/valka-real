@@ -1,0 +1,8 @@
+[package]
+name    = "valka-pdf"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+valka-io       = { workspace = true }
+valka-compress = { workspace = true }

@@ -1,0 +1,6 @@
+[package]
+name    = "valka-compress"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

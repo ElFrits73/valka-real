@@ -1,0 +1,15 @@
+[package]
+name    = "valka-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "valka"
+path = "src/main.rs"
+
+[dependencies]
+valka-document = { workspace = true }
+valka-pdf      = { workspace = true }
+valka-docx     = { workspace = true }
+valka-image    = { workspace = true }
+valka-search   = { workspace = true }

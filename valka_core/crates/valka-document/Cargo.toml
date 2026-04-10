@@ -1,0 +1,10 @@
+[package]
+name    = "valka-document"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+valka-pdf    = { workspace = true }
+valka-docx   = { workspace = true }
+valka-image  = { workspace = true }
+valka-search = { workspace = true }

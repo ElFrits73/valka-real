@@ -1,0 +1,6 @@
+[package]
+name    = "valka-io"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
